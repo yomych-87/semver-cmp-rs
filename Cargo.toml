@@ -1,0 +1,17 @@
+[package]
+name = "semver-cmp-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["yomych-87"]
+description = "Compare two semantic versions and print the greater one"
+license = "MIT"
+
+[dependencies]
+
+[lib]
+name = "semver_cmp"
+path = "src/lib.rs"
+
+[[bin]]
+name = "semcmp"
+path = "src/main.rs"
